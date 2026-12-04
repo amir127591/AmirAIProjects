@@ -1,1 +1,28 @@
 # AmirAIProjects
+
+# Hi, I'm Amir 👋
+
+## About Me
+I'm learning Python and Arduino, Artificial Intelligence
+and Machine Learning.
+
+## Skills
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+
+## Currently Learning
+- Machine Learning
+- Data Analysis
+- Git & GitHub
+
+## My Projects
+- Python Basics
+- Data Analysis
+- Iris Flower Classification
+
+## Goals
+Building real-world AI projects 🚀
