@@ -5,7 +5,7 @@
 </p>
 # AmirAIProjects
 
-# Hi, I'm Amir 👋
+# Hi, I'm Amirmohammad Mahdavi 👋
 
 ## About Me
 I'm learning Python and Arduino, Artificial Intelligence
